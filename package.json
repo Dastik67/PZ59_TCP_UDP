@@ -1,0 +1,1 @@
+{"name":"pz59-tcp-udp","version":"1.0.0","private":true,"scripts":{"start":"node server.js","client":"node client.js"},"engines":{"node":">=20"}}
